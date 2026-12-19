@@ -1,0 +1,40 @@
+[project]
+name = "12-10"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "eunji0316", email = "e775un16@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.6,<3",
+  "transformers==4.57.6",
+  "peft==0.18.1",
+  "accelerate==1.15.0",
+  "sentencepiece==0.2.3",
+  "protobuf==7.36.2",]
+
+[project.scripts]
+12-10 = "12_10:main"
+prepare = "botkit.commands:prepare"
+check = "botkit.commands:check"
+train = "botkit.commands:train"
+compare = "botkit.commands:compare"
+chat = "botkit.commands:chat"
+verify = "botkit.commands:verify"
+
+[build-system]
+requires = ["uv_build>=0.12.12,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = ["botkit", "shared", "student_bot"]
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cuda", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]

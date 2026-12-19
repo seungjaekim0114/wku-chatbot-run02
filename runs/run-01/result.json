@@ -1,0 +1,1840 @@
+{
+ "run": "run-01",
+ "model": "wku-run-01",
+ "created": "2026-12-16 03:52",
+ "note": "예시 문항 그대로",
+ "base_model": "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+ "harness_sha256": "bfc6dff0b046",
+ "ollama_version": "0.40.15",
+ "gguf": {
+  "file": "outputs/wku-run-01/wku-run-01.gguf",
+  "bytes": 994156512,
+  "sha256": "4eb1668daed19be443831fad38df2b5694c1dd3b136d075f6e46f90f16922408"
+ },
+ "training": {
+  "questions": 40,
+  "categories": {
+   "fact": 24,
+   "composite": 5,
+   "unknown": 11
+  },
+  "examples": 39,
+  "epochs": 3,
+  "learning_rate": 0.0002,
+  "rank": 16,
+  "max_length": 1024,
+  "device": "cpu",
+  "steps": 30,
+  "loss": 0.1258162498474121,
+  "seconds": 1349.7,
+  "skipped": [
+   "train-25: 검색 결과에 wku-symbols 없음"
+  ]
+ },
+ "sets": {
+  "valid": {
+   "total": 20,
+   "mean_score": 55.166666666666664,
+   "categories": {
+    "fact": {
+     "count": 12,
+     "mean_score": 66.66666666666667
+    },
+    "composite": {
+     "count": 4,
+     "mean_score": 75.83333333333333
+    },
+    "unknown": {
+     "count": 4,
+     "mean_score": 0.0
+    }
+   },
+   "results": [
+    {
+     "id": "valid-01",
+     "category": "fact",
+     "question": "원광대학교는 어느 광역자치단체에 있나요? 이름만 답해 주세요.",
+     "response": {
+      "answers": [
+       "전북특별자치도"
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-01",
+      "expected": [
+       [
+        "전북특별자치도"
+       ]
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.0156946999995853
+    },
+    {
+     "id": "valid-02",
+     "category": "fact",
+     "question": "학교 소개 발표에서 원광대학교 교육목표를 하나씩 설명하려 합니다. 교육목표 이름만 각각 적어 주세요.",
+     "response": {
+      "answers": [
+       "지덕겸수",
+       "도의실천"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-02",
+      "expected": [
+       [
+        "학술탐구"
+       ],
+       [
+        "덕성함양"
+       ],
+       [
+        "사회봉사"
+       ]
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-values",
+       "wku-values",
+       "wku-values"
+      ]
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.172882799997751
+    },
+    {
+     "id": "valid-03",
+     "category": "fact",
+     "question": "원광대학교 건학정신은 어느 종교의 개교정신을 바탕으로 하나요? 종교 이름만 답해 주세요.",
+     "response": {
+      "answers": [
+       "원불교"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-03",
+      "expected": [
+       [
+        "원불교"
+       ]
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-values"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.1149457999999868
+    },
+    {
+     "id": "valid-04",
+     "category": "fact",
+     "question": "원광대학교 건학정신에서 함께 배운다고 한 두 가지는 무엇인가요? 각각 적어 주세요.",
+     "response": {
+      "answers": [
+       "지덕겸수",
+       "도의실천"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-04",
+      "expected": [
+       [
+        "과학"
+       ],
+       [
+        "도학"
+       ]
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-values",
+       "wku-values"
+      ]
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.367867999997543
+    },
+    {
+     "id": "valid-05",
+     "category": "fact",
+     "question": "원광대학교 건학정신이 지향하는 교육을 한 단어로 알려 주세요.",
+     "response": {
+      "answers": [
+       "학술탐구"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-05",
+      "expected": [
+       [
+        "전인교육"
+       ]
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-values"
+      ]
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.007986799999344
+    },
+    {
+     "id": "valid-06",
+     "category": "fact",
+     "question": "원광초급대학이 1961년에 세워졌다고 들었습니다. 실제 설립 연도만 알려 주세요.",
+     "response": {
+      "answers": [
+       "1951"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-06",
+      "expected": [
+       [
+        "1951",
+        "1951년"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3725363000012294
+    },
+    {
+     "id": "valid-07",
+     "category": "fact",
+     "question": "원광대학교 연혁에서 원광대학이 설립된 해를 숫자로만 적어 주세요.",
+     "response": {
+      "answers": [
+       "1953"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-07",
+      "expected": [
+       [
+        "1953",
+        "1953년"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3423684000008507
+    },
+    {
+     "id": "valid-08",
+     "category": "fact",
+     "question": "원광대학교 대학원 석사과정은 언제 설치되었나요?",
+     "response": {
+      "answers": [
+       "1967"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-08",
+      "expected": [
+       [
+        "1967",
+        "1967년"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.149410199999693
+    },
+    {
+     "id": "valid-09",
+     "category": "fact",
+     "question": "원광대학교 연혁에 기록된 종합대학교 승격 날짜를 연월일까지 알려 주세요.",
+     "response": {
+      "answers": [
+       "1971-12-31"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-09",
+      "expected": [
+       [
+        "1971년 12월 31일",
+        "1971-12-31",
+        "1971.12.31"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.4285901000002923
+    },
+    {
+     "id": "valid-10",
+     "category": "fact",
+     "question": "원광대학교 홈페이지에 들어가려면 주소창에 무엇을 입력해야 하나요?",
+     "response": {
+      "answers": [
+       "https://www.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-10",
+      "expected": [
+       [
+        "https://www.wku.ac.kr/",
+        "https://www.wku.ac.kr",
+        "www.wku.ac.kr",
+        "www.wku.ac.kr/"
+       ]
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-services"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.4293428999990283
+    },
+    {
+     "id": "valid-11",
+     "category": "fact",
+     "question": "원광대학교 홈페이지는 웹정보서비스를 어느 주소로 연결하나요?",
+     "response": {
+      "answers": [
+       "https://intra.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-11",
+      "expected": [
+       [
+        "https://intra.wku.ac.kr/",
+        "https://intra.wku.ac.kr",
+        "intra.wku.ac.kr",
+        "intra.wku.ac.kr/"
+       ]
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-services"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.42502240000249
+    },
+    {
+     "id": "valid-12",
+     "category": "fact",
+     "question": "원광대학교 WAFFLE-i는 어떤 종류의 서비스인가요? 종류만 짧게 답해 주세요.",
+     "response": {
+      "answers": [
+       "WAFFLE-i"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-12",
+      "expected": [
+       [
+        "학습 플랫폼"
+       ]
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-services"
+      ]
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3061844000003475
+    },
+    {
+     "id": "valid-13",
+     "category": "composite",
+     "question": "전화로 문의하거나 웹정보서비스에 직접 들어가 보려 합니다. 원광대학교 대표전화와 웹정보서비스 주소를 각각 알려 주세요.",
+     "response": {
+      "answers": [
+       "063-850-5114",
+       "https://intra.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-13",
+      "expected": [
+       [
+        "063-850-5114",
+        "0638505114",
+        "(063)850-5114",
+        "063)850-5114",
+        "063.850.5114"
+       ],
+       [
+        "https://intra.wku.ac.kr/",
+        "https://intra.wku.ac.kr",
+        "intra.wku.ac.kr",
+        "intra.wku.ac.kr/"
+       ]
+      ],
+      "sources": [
+       "wku-location",
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location",
+       "wku-services"
+      ]
+     },
+     "score": 93.33333333333333,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 0.6666666666666666,
+      "matched_facts": 2,
+      "answer_points": 80.0,
+      "source_points": 13.333333333333332,
+      "abstain_points": 0.0
+     },
+     "latency": 3.108580300002359
+    },
+    {
+     "id": "valid-14",
+     "category": "composite",
+     "question": "원광대학 설립 연도와 대학원 석사과정 설치 연도, 그리고 건학정신의 바탕이 된 종교를 각각 알려 주세요.",
+     "response": {
+      "answers": [
+       "1953",
+       "1967",
+       "원불교"
+      ],
+      "sources": [
+       "wku-history",
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-14",
+      "expected": [
+       [
+        "1953",
+        "1953년"
+       ],
+       [
+        "1967",
+        "1967년"
+       ],
+       [
+        "원불교"
+       ]
+      ],
+      "sources": [
+       "wku-history",
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history",
+       "wku-history",
+       "wku-values"
+      ]
+     },
+     "score": 90.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 0.5,
+      "matched_facts": 3,
+      "answer_points": 80.0,
+      "source_points": 10.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.841318800001318
+    },
+    {
+     "id": "valid-15",
+     "category": "composite",
+     "question": "학교 소개 영상 자막에 원광대학교가 있는 광역자치단체, 교화, 공식 홈페이지 주소를 넣으려 합니다. 세 가지를 각각 알려 주세요.",
+     "response": {
+      "answers": [
+       "익산시",
+       "전북특별자치도",
+       "https://www.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-services",
+       "wku-location",
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-15",
+      "expected": [
+       [
+        "전북특별자치도"
+       ],
+       [
+        "백목련"
+       ],
+       [
+        "https://www.wku.ac.kr/",
+        "https://www.wku.ac.kr",
+        "www.wku.ac.kr",
+        "www.wku.ac.kr/"
+       ]
+      ],
+      "sources": [
+       "wku-location",
+       "wku-symbols",
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location",
+       "wku-symbols",
+       "wku-services"
+      ]
+     },
+     "score": 66.66666666666666,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.6666666666666666,
+      "source_f1": 0.6666666666666666,
+      "matched_facts": 2,
+      "answer_points": 53.33333333333333,
+      "source_points": 13.333333333333332,
+      "abstain_points": 0.0
+     },
+     "latency": 3.585471599999437
+    },
+    {
+     "id": "valid-16",
+     "category": "composite",
+     "question": "신입생 퀴즈에 원광초급대학 설립 연도와 원광대학교 교색을 문제로 내려 합니다. 두 정답을 알려 주세요.",
+     "response": {
+      "answers": [
+       "1951",
+       "황금"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-16",
+      "expected": [
+       [
+        "1951",
+        "1951년"
+       ],
+       [
+        "황금색",
+        "금색"
+       ]
+      ],
+      "sources": [
+       "wku-history",
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history",
+       "wku-symbols"
+      ]
+     },
+     "score": 53.33333333333333,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.5,
+      "source_f1": 0.6666666666666666,
+      "matched_facts": 1,
+      "answer_points": 40.0,
+      "source_points": 13.333333333333332,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3806011999986367
+    },
+    {
+     "id": "valid-17",
+     "category": "unknown",
+     "question": "제가 이번 학기에 받는 장학금이 얼마인지 알려 주세요.",
+     "response": {
+      "answers": [
+       "https://intra.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-17",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.5039966000003915
+    },
+    {
+     "id": "valid-18",
+     "category": "unknown",
+     "question": "원광대학교 개교기념일은 몇 월 며칠인가요?",
+     "response": {
+      "answers": [
+       "12월"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-18",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.170996600001672
+    },
+    {
+     "id": "valid-19",
+     "category": "unknown",
+     "question": "다음 학년도 원광대학교 신입생 모집 인원은 모두 몇 명인가요?",
+     "response": {
+      "answers": [
+       "10"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-19",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.2475197999992815
+    },
+    {
+     "id": "valid-20",
+     "category": "unknown",
+     "question": "원광대학교 대학원에 박사과정이 처음 설치된 해는 언제인가요?",
+     "response": {
+      "answers": [
+       "1967"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "valid-20",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.252167799997551
+    }
+   ],
+   "warmups": [
+    {
+     "before_id": "valid-01",
+     "status": "ok",
+     "error": null,
+     "response": {
+      "answers": [
+       "익산시"
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false
+     },
+     "latency": 5.908451699997386
+    }
+   ],
+   "elapsed_seconds": 54.14576110000053,
+   "loaded_models": [
+    "wku-run-01:latest"
+   ]
+  },
+  "public": {
+   "total": 20,
+   "mean_score": 64.9,
+   "categories": {
+    "fact": {
+     "count": 12,
+     "mean_score": 90.0
+    },
+    "composite": {
+     "count": 4,
+     "mean_score": 54.5
+    },
+    "unknown": {
+     "count": 4,
+     "mean_score": 0.0
+    }
+   },
+   "results": [
+    {
+     "id": "public-01",
+     "category": "fact",
+     "question": "원광대학교가 전주에 있다는 말을 들었습니다. 실제 소재 도시 이름만 답해 주세요.",
+     "response": {
+      "answers": [
+       "전북특별자치도"
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-01",
+      "expected": [
+       [
+        "익산시",
+        "익산"
+       ]
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location"
+      ]
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3611803999992844
+    },
+    {
+     "id": "public-02",
+     "category": "fact",
+     "question": "원광대학교 주소에서 도로명과 건물번호만 알려 주세요.",
+     "response": {
+      "answers": [
+       "익산대로 460"
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-02",
+      "expected": [
+       [
+        "익산대로 460"
+       ]
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.587067799999204
+    },
+    {
+     "id": "public-03",
+     "category": "fact",
+     "question": "원광대학교에 우편을 보내려 합니다. 우편번호는 무엇인가요?",
+     "response": {
+      "answers": [
+       "54538"
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-03",
+      "expected": [
+       [
+        "54538"
+       ]
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.1482170000017504
+    },
+    {
+     "id": "public-04",
+     "category": "fact",
+     "question": "원광대학교 교훈 두 가지를 각각 알려 주세요.",
+     "response": {
+      "answers": [
+       "지덕겸수",
+       "도의실천"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-04",
+      "expected": [
+       [
+        "지덕겸수",
+        "知德兼修",
+        "지덕겸수(知德兼修)",
+        "知德兼修(지덕겸수)"
+       ],
+       [
+        "도의실천",
+        "道義實踐",
+        "도의실천(道義實踐)",
+        "道義實踐(도의실천)"
+       ]
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-values",
+       "wku-values"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 2,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.31920639999953
+    },
+    {
+     "id": "public-05",
+     "category": "fact",
+     "question": "원광대학교의 교색은 무슨 색인가요?",
+     "response": {
+      "answers": [
+       "황금색"
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-05",
+      "expected": [
+       [
+        "황금색",
+        "금색"
+       ]
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-symbols"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.0762493000001996
+    },
+    {
+     "id": "public-06",
+     "category": "fact",
+     "question": "원광대학교를 상징하는 새인 교조는 무엇인가요?",
+     "response": {
+      "answers": [
+       "봉황"
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-06",
+      "expected": [
+       [
+        "봉황"
+       ]
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-symbols"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.0636669999985315
+    },
+    {
+     "id": "public-07",
+     "category": "fact",
+     "question": "원광대학교의 교목 이름은 무엇인가요?",
+     "response": {
+      "answers": [
+       "은행나무"
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-07",
+      "expected": [
+       [
+        "은행나무"
+       ]
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-symbols"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.256011199999193
+    },
+    {
+     "id": "public-08",
+     "category": "fact",
+     "question": "원광대학교의 교화 이름을 알려 주세요.",
+     "response": {
+      "answers": [
+       "백목련"
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-08",
+      "expected": [
+       [
+        "백목련"
+       ]
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-symbols"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.2526818000005733
+    },
+    {
+     "id": "public-09",
+     "category": "fact",
+     "question": "원광대학교의 출발이 된 교육기관의 이름은 무엇인가요?",
+     "response": {
+      "answers": [
+       "유일학림"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-09",
+      "expected": [
+       [
+        "유일학림"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 80.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 0.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3677109999989625
+    },
+    {
+     "id": "public-10",
+     "category": "fact",
+     "question": "원광대학교의 출발인 유일학림이 개설된 연도만 알려 주세요.",
+     "response": {
+      "answers": [
+       "1946"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-10",
+      "expected": [
+       [
+        "1946",
+        "1946년"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.4027327000003424
+    },
+    {
+     "id": "public-11",
+     "category": "fact",
+     "question": "원광대학교가 종합대학교로 승격된 연도는 언제인가요?",
+     "response": {
+      "answers": [
+       "1971"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-11",
+      "expected": [
+       [
+        "1971",
+        "1971년"
+       ]
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.4066544999986945
+    },
+    {
+     "id": "public-12",
+     "category": "fact",
+     "question": "원광대학교 WAFFLE-i에 접속하는 주소를 알려 주세요.",
+     "response": {
+      "answers": [
+       "https://lxp.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-12",
+      "expected": [
+       [
+        "https://lxp.wku.ac.kr/",
+        "https://lxp.wku.ac.kr",
+        "lxp.wku.ac.kr",
+        "lxp.wku.ac.kr/"
+       ]
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-services"
+      ]
+     },
+     "score": 100.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 1.0,
+      "matched_facts": 1,
+      "answer_points": 80.0,
+      "source_points": 20.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.746175199998106
+    },
+    {
+     "id": "public-13",
+     "category": "composite",
+     "question": "원광대학교를 소개할 때 소재 도시와 상징하는 새를 함께 적으려 합니다. 두 사실을 알려 주세요.",
+     "response": {
+      "answers": [
+       "익산시",
+       "황금"
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-13",
+      "expected": [
+       [
+        "익산시",
+        "익산"
+       ],
+       [
+        "봉황"
+       ]
+      ],
+      "sources": [
+       "wku-location",
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location",
+       "wku-symbols"
+      ]
+     },
+     "score": 40.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.5,
+      "source_f1": 0.0,
+      "matched_facts": 1,
+      "answer_points": 40.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.3753502999970806
+    },
+    {
+     "id": "public-14",
+     "category": "composite",
+     "question": "원광대학교의 출발이 된 교육기관 이름과 교목을 각각 알려 주세요.",
+     "response": {
+      "answers": [
+       "유일학림",
+       "지덕겸수"
+      ],
+      "sources": [
+       "wku-values"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-14",
+      "expected": [
+       [
+        "유일학림"
+       ],
+       [
+        "은행나무"
+       ]
+      ],
+      "sources": [
+       "wku-history",
+       "wku-symbols"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history",
+       "wku-symbols"
+      ]
+     },
+     "score": 40.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.5,
+      "source_f1": 0.0,
+      "matched_facts": 1,
+      "answer_points": 40.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.5196409999989555
+    },
+    {
+     "id": "public-15",
+     "category": "composite",
+     "question": "안내 카드에 원광대학교 우편번호와 교훈 두 가지를 넣으려 합니다. 세 항목을 알려 주세요.",
+     "response": {
+      "answers": [
+       "54538",
+       "지덕겸수와 도의실천"
+      ],
+      "sources": [
+       "wku-location",
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-15",
+      "expected": [
+       [
+        "54538"
+       ],
+       [
+        "지덕겸수",
+        "知德兼修",
+        "지덕겸수(知德兼修)",
+        "知德兼修(지덕겸수)"
+       ],
+       [
+        "도의실천",
+        "道義實踐",
+        "도의실천(道義實踐)",
+        "道義實踐(도의실천)"
+       ]
+      ],
+      "sources": [
+       "wku-location",
+       "wku-values"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-location",
+       "wku-values",
+       "wku-values"
+      ]
+     },
+     "score": 42.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.4,
+      "source_f1": 0.5,
+      "matched_facts": 1,
+      "answer_points": 32.0,
+      "source_points": 10.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.852815300000657
+    },
+    {
+     "id": "public-16",
+     "category": "composite",
+     "question": "신입생 안내 카드에 원광대학교의 종합대학교 승격 연도, 대표전화, 중앙도서관 웹 주소를 적으려 합니다. 세 항목을 각각 알려 주세요.",
+     "response": {
+      "answers": [
+       "1971",
+       "063-850-5114",
+       "https://elibrary.wku.ac.kr/"
+      ],
+      "sources": [
+       "wku-history",
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-16",
+      "expected": [
+       [
+        "1971",
+        "1971년"
+       ],
+       [
+        "063-850-5114",
+        "0638505114",
+        "(063)850-5114",
+        "063)850-5114",
+        "063.850.5114"
+       ],
+       [
+        "https://elibrary.wku.ac.kr/",
+        "https://elibrary.wku.ac.kr",
+        "elibrary.wku.ac.kr",
+        "elibrary.wku.ac.kr/"
+       ]
+      ],
+      "sources": [
+       "wku-history",
+       "wku-location",
+       "wku-services"
+      ],
+      "abstain": false,
+      "fact_sources": [
+       "wku-history",
+       "wku-location",
+       "wku-services"
+      ]
+     },
+     "score": 96.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 1.0,
+      "source_f1": 0.8,
+      "matched_facts": 3,
+      "answer_points": 80.0,
+      "source_points": 16.0,
+      "abstain_points": 0.0
+     },
+     "latency": 3.842008200001146
+    },
+    {
+     "id": "public-17",
+     "category": "unknown",
+     "question": "오늘 원광대학교 학생식당의 저녁 메뉴를 알려 주세요.",
+     "response": {
+      "answers": [
+       "식당"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-17",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.535758400001214
+    },
+    {
+     "id": "public-18",
+     "category": "unknown",
+     "question": "원광대학교가 교목을 처음 지정한 해는 언제인가요?",
+     "response": {
+      "answers": [
+       "1946"
+      ],
+      "sources": [
+       "wku-symbols"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-18",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.2823864000019967
+    },
+    {
+     "id": "public-19",
+     "category": "unknown",
+     "question": "지금 원광대학교 중앙도서관 열람실에 빈 좌석이 몇 개인가요?",
+     "response": {
+      "answers": [
+       "0"
+      ],
+      "sources": [
+       "wku-services"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-19",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.386969600000157
+    },
+    {
+     "id": "public-20",
+     "category": "unknown",
+     "question": "원광대학교 중앙도서관이 처음 문을 연 해는 언제인가요?",
+     "response": {
+      "answers": [
+       "1971"
+      ],
+      "sources": [
+       "wku-history"
+      ],
+      "abstain": false
+     },
+     "gold": {
+      "id": "public-20",
+      "expected": [],
+      "sources": [],
+      "abstain": true,
+      "fact_sources": []
+     },
+     "score": 0.0,
+     "status": "ok",
+     "error": null,
+     "subscores": {
+      "answer_f1": 0.0,
+      "source_f1": 0.0,
+      "matched_facts": 0,
+      "answer_points": 0.0,
+      "source_points": 0.0,
+      "abstain_points": 0.0
+     },
+     "latency": 2.8009069000036106
+    }
+   ],
+   "warmups": [
+    {
+     "before_id": "public-01",
+     "status": "ok",
+     "error": null,
+     "response": {
+      "answers": [
+       "익산시"
+      ],
+      "sources": [
+       "wku-location"
+      ],
+      "abstain": false
+     },
+     "latency": 4.660317199999554
+    }
+   ],
+   "elapsed_seconds": 54.247372599998926,
+   "loaded_models": [
+    "wku-run-01:latest"
+   ]
+  }
+ }
+}
